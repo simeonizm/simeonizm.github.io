@@ -923,3 +923,9 @@ figure.ad { margin: 0; display: grid; gap: 0.5rem; }
 figure.ad img, figure.ad video { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; background: #000; }
 figure.ad figcaption { font-size: var(--t-xs, 0.8125rem); color: var(--muted); }
 @media (max-width: 720px) { .ad-grid.ad-3, .ad-grid.ad-2 { grid-template-columns: minmax(0, 1fr); } .ad-grid.ad-1 { max-width: none; } }
+
+/* PDF download button (career page only) */
+.career-intro { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.pdf-dl { display: inline-flex; align-items: center; gap: .4rem; padding: .55rem .95rem; border: 1px solid var(--fg); border-radius: 4px; color: var(--fg); text-decoration: none; font-size: var(--t-sm, .9375rem); font-weight: 600; white-space: nowrap; transition: background .15s ease, color .15s ease; }
+.pdf-dl:hover, .pdf-dl:focus-visible { background: var(--fg); color: var(--bg); }
+@media print { .pdf-dl { display: none; } }
