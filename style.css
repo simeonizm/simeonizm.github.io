@@ -913,3 +913,13 @@ body, .pbody p, .pbody li, .takeaway p { letter-spacing: 0; }
 .subpanel-desc b { color: var(--fg); font-weight: 700; }
 .subpanel-desc a { color: var(--faint); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 .subpanel-desc a:hover, .subpanel-desc a:focus-visible { color: var(--fg); text-decoration-color: var(--fg); }
+
+/* ad creative gallery (Nordy ads) */
+.ad-grid { display: grid; gap: 1.2rem; margin-top: 1.4rem; align-items: start; }
+.ad-grid.ad-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ad-grid.ad-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ad-grid.ad-1 { grid-template-columns: minmax(0, 1fr); max-width: 66%; }
+figure.ad { margin: 0; display: grid; gap: 0.5rem; }
+figure.ad img, figure.ad video { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; background: #000; }
+figure.ad figcaption { font-size: var(--t-xs, 0.8125rem); color: var(--muted); }
+@media (max-width: 720px) { .ad-grid.ad-3, .ad-grid.ad-2 { grid-template-columns: minmax(0, 1fr); } .ad-grid.ad-1 { max-width: none; } }
