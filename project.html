@@ -1010,23 +1010,23 @@
       </article>
     <nav class="pager" aria-label="다른 프로젝트">
       <a href="#h-daypass"><span class="label">← 이전 프로젝트</span><b>결제 장벽을 낮춘 1일 패스권 기획·출시</b></a>
-      <a href="#g-dashboard"><span class="label">다음 프로젝트 →</span><b>그로스 대시보드 설계 · 구축 · 운영</b></a>
+      <a href="#g-dashboard"><span class="label">다음 프로젝트 →</span><b>그로스 대시보드 구축과 지표 기준 바로잡기</b></a>
     </nav>
   </div>
 </section>
-<section class="proj-page" id="g-dashboard" data-title="그로스 대시보드 설계 · 구축 · 운영" hidden>
+<section class="proj-page" id="g-dashboard" data-title="그로스 대시보드 구축과 지표 기준 바로잡기" hidden>
   <div class="wrap">
     <p class="label crumb proj-crumb"><a href="career.html#gaon-himitsu">← 가온프라임 / Himitsuchat</a></p>
       <article class="project">
         <div class="project-head">
-          <p class="label">Himitsu · 대시보드 · 2026.09 — 현재</p>
-          <h1 class="ptitle">그로스 대시보드 설계 · 구축 · 운영</h1>
-          <span class="kpi">사내 그로스 대시보드 구축 · 운영 배포 20회 이상</span>
+          <p class="label">Himitsu · 대시보드 · 지표 정의 · 2026.09 — 현재</p>
+          <h1 class="ptitle">그로스 대시보드 구축과 지표 기준 바로잡기</h1>
+          <span class="kpi">사내 그로스 대시보드 구축 · 매출 기준 결제 DB로 전환</span>
         </div>
         <div class="pbody">
           <div>
             <h4>배경</h4>
-            <p>유입·가입·대화·결제와 광고 성과가 여러 도구에 흩어져 있었습니다. 이를 한 화면에서 보는 사내 대시보드를 기획하고 수집부터 배포·운영까지 혼자 맡았습니다. 9월 중순부터 운영 배포는 20회가 넘습니다.</p>
+            <p>유입·가입·대화·결제와 광고 성과가 여러 도구에 흩어져 있었습니다. 이를 한 화면에서 보는 사내 대시보드를 기획하고 수집부터 배포·운영까지 혼자 맡았습니다. 만드는 중에 실제와 다르게 나오는 숫자를 여럿 찾아, 보여 주기 전에 기준부터 고쳤습니다.</p>
           </div>
           <dl class="facts">
             <dt>데이터 소스</dt><dd>PostgreSQL 운영 DB · GA4 BigQuery 원본 · GA4 Data API · Google Ads · Stripe 결제</dd>
@@ -1036,40 +1036,17 @@
             <dt>문서</dt><dd>지표 정의, 데이터 출처, 갱신 방식, 후속 개발 인계 자료</dd>
           </dl>
           <div>
-            <h4>수행</h4>
+            <h4>구축</h4>
             <ul>
               <li>운영 DB, GA4, BigQuery, Google Ads, Stripe 데이터를 연결하는 수집·가공 파이프라인을 만들었습니다.</li>
               <li>GA4 이벤트는 BigQuery 원본을 우선하고, 원본이 없는 날짜만 API 값으로 채우며 화면에 표시했습니다.</li>
-              <li>접근성 대비 검사를 통과한 팔레트로 라이트 테마로 리디자인하고, 하드코딩된 색 141개를 디자인 토큰으로 정리했습니다.</li>
             </ul>
           </div>
-          <aside class="takeaway"><p class="label">인사이트</p><p class="tk-head">대시보드의 핵심은 지표 정의다.</p><p>숫자마다 출처와 뜻을 정해 둬야 같은 화면을 보고 같은 결론을 냅니다.</p></aside>
-        </div>
-      </article>
-    <nav class="pager" aria-label="다른 프로젝트">
-      <a href="#h-xads"><span class="label">← 이전 프로젝트</span><b>X(트위터) 대만 타깃 광고 운영과 측정 체계</b></a>
-      <a href="#g-metrics"><span class="label">다음 프로젝트 →</span><b>그로스 데이터 분석과 지표 기준 바로잡기</b></a>
-    </nav>
-  </div>
-</section>
-<section class="proj-page" id="g-metrics" data-title="그로스 데이터 분석과 지표 기준 바로잡기" hidden>
-  <div class="wrap">
-    <p class="label crumb proj-crumb"><a href="career.html#gaon-himitsu">← 가온프라임 / Himitsuchat</a></p>
-      <article class="project">
-        <div class="project-head">
-          <p class="label">Himitsu · 지표 정의</p>
-          <h1 class="ptitle">그로스 데이터 분석과 지표 기준 바로잡기</h1>
-        </div>
-        <div class="pbody">
           <div>
-            <h4>배경</h4>
-            <p>대시보드를 만들며 실제와 다르게 나오는 숫자를 여럿 찾았고, 보여 주기 전에 기준부터 고쳤습니다.</p>
-          </div>
-          <div>
-            <h4>바로잡은 것</h4>
+            <h4>바로잡은 지표</h4>
             <ul>
-              <li><b>무료 챗 한도 퍼널.</b> ‘한도 도달’과 ‘한도 리텐션’ 퍼널을 설계했습니다. UTC/KST 날짜 경계와 게스트→회원 스레드 이관이라는 측정 오류 두 가지를 찾아, 이벤트 누락처럼 보이던 사례를 모두 설명했습니다.</li>
               <li><b>매출 기준.</b> GA4 purchase 이벤트가 일부 빠지는 것을 확인하고(결제 DB 대비 약 30% 누락) 매출 기준을 결제 DB로 바꿨습니다.</li>
+              <li><b>무료 챗 한도 퍼널.</b> ‘한도 도달’과 ‘한도 리텐션’ 퍼널을 설계했습니다. UTC/KST 날짜 경계와 게스트→회원 스레드 이관이라는 측정 오류 두 가지를 찾아, 이벤트 누락처럼 보이던 사례를 모두 설명했습니다.</li>
               <li><b>광고 지표.</b> 광고비가 계속 0원으로 나오던 버그와 매체별 유입 중복 집계 버그를 고쳤습니다. ROAS는 광고 매체 매출만으로 다시 계산했고, 연동되지 않는 X(트위터) 광고비는 수동 기록 체계로 채웠습니다.</li>
               <li><b>결제 퍼널.</b> 결제 버튼 클릭 후 결제 완료까지의 흐름(전환율 약 28%)을 분석하고, DB에 남지 않는 결제 실패 데이터의 한계를 정리했습니다.</li>
             </ul>
@@ -1081,11 +1058,11 @@
               <div class="bar"><span class="k">결제 완료</span><span class="track"><span class="fill" style="width:28.0%"></span></span><span class="v">약 28</span></div>
             </div>
           </div>
-          <aside class="takeaway"><p class="label">인사이트</p><p class="tk-head">보여주기 전에, 맞는지부터.</p><p>누락처럼 보이던 숫자도 날짜 경계와 계정 이관을 따라가면 설명됐습니다. 원본과 맞춘 지표만 의사결정에 썼습니다.</p></aside>
+          <aside class="takeaway"><p class="label">인사이트</p><p class="tk-head">대시보드의 핵심은 지표 정의다.</p><p>숫자마다 출처와 뜻을 정하고 원본과 맞춘 지표만 화면에 올렸습니다.</p></aside>
         </div>
       </article>
     <nav class="pager" aria-label="다른 프로젝트">
-      <a href="#g-dashboard"><span class="label">← 이전 프로젝트</span><b>그로스 대시보드 설계 · 구축 · 운영</b></a>
+      <a href="#h-xads"><span class="label">← 이전 프로젝트</span><b>X(트위터) 대만 타깃 광고 운영과 측정 체계</b></a>
       <a href="#g-incident"><span class="label">다음 프로젝트 →</span><b>장애 대응과 운영 안정화</b></a>
     </nav>
   </div>
@@ -1140,7 +1117,7 @@
         </div>
       </article>
     <nav class="pager" aria-label="다른 프로젝트">
-      <a href="#g-metrics"><span class="label">← 이전 프로젝트</span><b>그로스 데이터 분석과 지표 기준 바로잡기</b></a>
+      <a href="#g-dashboard"><span class="label">← 이전 프로젝트</span><b>그로스 대시보드 구축과 지표 기준 바로잡기</b></a>
       <a href="#g-image"><span class="label">다음 프로젝트 →</span><b>생성형 AI 이미지 파이프라인</b></a>
     </nav>
   </div>
