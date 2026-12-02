@@ -74,11 +74,8 @@
               <div class="bar"><span class="k">개선 전 (2026.08)</span><span class="track"><span class="fill ghost" style="width:0.4%"></span></span><span class="v">28개</span></div>
               <div class="bar"><span class="k">개선 후 (2026.09)</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="v">7,669개</span></div>
             </div>
-            <p class="stack-k" style="margin:1.6rem 0 .5rem">검색으로 들어온 상세 페이지 클릭</p>
-            <div class="bars" role="img" aria-label="상세 페이지 검색 클릭: 개선 전 대비 약 17배">
-              <div class="bar"><span class="k">개선 전 (2026.08)</span><span class="track"><span class="fill ghost" style="width:5.9%"></span></span><span class="v">기준</span></div>
-              <div class="bar"><span class="k">개선 후 (2026.11)</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="v">약 17배</span></div>
-            </div>
+            <p class="stack-k" style="margin:1.6rem 0 .3rem">검색으로 들어온 상세 페이지 클릭 (2026.08 → 2026.11)</p>
+            <p style="font-size:var(--t-lg);font-weight:600;margin:0">약 17배 증가</p>
             <ul style="margin-top:1.4rem">
               <li>검색에 노출되는 워크플로·EasyApp 상세 페이지가 약 72배로 늘었고, 상세 페이지 검색 노출은 약 19배, 클릭은 약 17배가 됐습니다(8월 대비 11월, Search Console).</li>
               <li>검색으로 상세 페이지에 처음 들어온 방문도 약 15배로 늘었습니다(Mixpanel).</li>
@@ -101,7 +98,7 @@
     <p class="label crumb proj-crumb"><a href="career.html#gaon-nordy">← 가온프라임 / Nordy</a></p>
       <article class="project">
         <div class="project-head">
-          <p class="label">Nordy · 퍼포먼스 마케팅 · 2026.03 — 11</p>
+          <p class="label">Nordy · 퍼포먼스 마케팅 · 2026.03 — 진행 중</p>
           <h1 class="ptitle">해외 광고: 시장 선정부터 집행·예산 재편까지</h1>
         </div>
         <div class="pbody">
@@ -183,9 +180,13 @@
               </table>
             </div>
             <p style="margin-top:1rem">새 검색 캠페인은 브랜드·영상·이미지·경쟁사 4개 그룹으로 나누고, PMax의 실제 검색어로 키워드와 제외어를 채웠습니다.</p>
-            <p style="margin-top:.8rem">예산은 PMax 학습 기간의 성과를 보고 다시 나눴습니다. 구매 신호가 부족한 베트남은 빼고, 구매로 이어진 미국·브라질 두 나라에 예산을 더 편성했습니다.</p>
+            <p style="margin-top:.8rem">예산은 PMax 학습 기간의 신호를 보고 중간에 다시 나눴습니다. 구매 신호가 부족한 베트남은 빼고, 구매가 나온 미국·브라질 두 나라에 예산을 더 편성했습니다.</p>
           </div>
-          <aside class="takeaway"><p class="label">인사이트</p><p class="tk-head">예산은 구매를 따라간다.</p><p>가입 단가가 싼 시장 대신 첫 구매가 확인된 세 나라를 골랐고, 집행 뒤에는 구매 신호가 약한 베트남을 빼고 미국·브라질에 예산을 모았습니다.</p></aside>
+          <div>
+            <h4>현재 상태</h4>
+            <p>캠페인은 아직 집행 중이고, 성과를 판단하기 전 단계입니다. 위의 예산 재편은 학습 기간 신호에 따른 중간 조정입니다. 광고비를 회수했는지는 집행이 끝난 뒤 광고로 온 신규 고객의 첫 결제 매출로 판단합니다.</p>
+          </div>
+          <aside class="takeaway"><p class="label">인사이트</p><p class="tk-head">예산은 구매 신호를 따라 옮긴다.</p><p>가입 단가가 싼 시장 대신 첫 구매가 확인된 세 나라를 골랐고, 집행 중에는 구매 신호가 약한 베트남을 빼고 미국·브라질에 예산을 모으고 있습니다.</p></aside>
 
         </div>
       </article>
@@ -296,8 +297,10 @@
           <div>
             <h4>결과</h4>
             <ul>
-              <li>Mixpanel 이벤트 정의서와 유입 연결 개발 명세를 개발팀에 넘겼고, 이 기준으로 광고 성과 대시보드를 만들었습니다.</li>
-              <li>광고 성과는 첫 유료 접점 기준으로 통일했습니다. 가입은 광고 유입 후 7일 안, 구매는 가격 페이지부터 7일 안입니다.</li>
+              <li>광고 클릭부터 가입·생성·결제까지 한 사용자 기록으로 이어 볼 수 있게 됐습니다. 소셜 로그인을 거쳐도 광고 출처가 남고, 서버가 확정한 구매에도 출처가 붙습니다.</li>
+              <li>실제 이벤트를 검수해 첫 방문 UTM 누락, 광고 유입의 direct 오분류, 페이지뷰 중복(약 28%) 등 오류 5건을 찾아 수정 기준을 개발팀에 넘겼습니다.</li>
+              <li>무료 생성 10회·25회를 Light·Deep 기준으로 정했습니다. 25회 집단의 7일 안 첫 구매율은 1회 집단의 약 3.2배여서, 결제 가능성이 높은 사용자를 코호트로 따로 볼 수 있게 됐습니다.</li>
+              <li>이 기준으로 광고 성과 대시보드를 만들고, 캠페인별 성과를 같은 잣대로 비교하게 했습니다. 가입은 광고 유입 후 7일, 구매는 가격 페이지 진입 후 7일 안을 첫 유료 접점의 성과로 봅니다.</li>
             </ul>
           </div>
           <aside class="takeaway"><p class="label">인사이트</p><p class="tk-head">이벤트 이름보다 질문이 먼저다.</p><p>알고 싶은 질문 다섯 가지를 먼저 정하고, 그 답에 필요한 이벤트만 설계했습니다.</p></aside>
@@ -640,38 +643,33 @@
           </div>
           <div>
             <h4>성과: 첫 채팅</h4>
-            <p class="stack-k" style="margin-bottom:.5rem">하루 채팅 수 (개선 전 대비)</p>
-            <div class="bars" role="img" aria-label="하루 채팅 수: 개선 전 기준, 출시 1주 후 약 14배, 최근 7일 평균 약 11배">
-              <div class="bar"><span class="k">개선 전 (9월 하루 평균)</span><span class="track"><span class="fill ghost" style="width:7.1%"></span></span><span class="v">기준</span></div>
-              <div class="bar"><span class="k">출시 1주 후 (10/9)</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="v">약 14배</span></div>
-              <div class="bar"><span class="k">최근 7일 평균 (10/24~30)</span><span class="track"><span class="fill" style="width:78.6%"></span></span><span class="v">약 11배</span></div>
-            </div>
+            <p class="stack-k" style="margin-bottom:.3rem">하루 채팅 수 (9월 하루 평균 → 10/24~30 평균)</p>
+            <p style="font-size:var(--t-lg);font-weight:600;margin:0">약 11배 증가</p>
+            <p class="stack-k" style="margin-top:.3rem">출시 1주 후(10/9)에는 약 14배까지 늘었습니다.</p>
             <p class="stack-k" style="margin:1.6rem 0 .5rem">방문자 → 첫 채팅 전환율</p>
             <div class="bars" role="img" aria-label="첫 채팅 전환율: 개선 전 21.8%, 개선 후 27.5%">
               <div class="bar"><span class="k">개선 전 (9/20~10/2)</span><span class="track"><span class="fill ghost" style="width:21.8%"></span></span><span class="v">21.8%</span></div>
               <div class="bar"><span class="k">개선 후 (10/3~10/16)</span><span class="track"><span class="fill" style="width:27.5%"></span></span><span class="v">27.5%</span></div>
             </div>
-            <p class="stack-k" style="margin:1.6rem 0 .5rem">하루 무료 한도 도달 사용자 (개선 전 대비)</p>
-            <div class="bars" role="img" aria-label="한도 도달 사용자: 개선 전 기준, 개선 후 약 2.9배">
-              <div class="bar"><span class="k">개선 전 (9/20~30 평균)</span><span class="track"><span class="fill ghost" style="width:34.5%"></span></span><span class="v">기준</span></div>
-              <div class="bar"><span class="k">개선 후 (10/24~30 평균)</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="v">약 2.9배</span></div>
-            </div>
+            <p class="stack-k" style="margin:1.6rem 0 .3rem">하루 무료 한도 도달 사용자 (9/20~30 평균 → 10/24~30 평균)</p>
+            <p style="font-size:var(--t-lg);font-weight:600;margin:0">약 2.9배 증가</p>
             <ul style="margin-top:1.4rem">
               <li>무료 사용량을 다 쓰는 사람이 늘어 결제 퍼널 입구가 넓어졌습니다.</li>
             </ul>
           </div>
           <div>
             <h4>성과: 재대화</h4>
-            <p class="stack-k" style="margin-bottom:.5rem">회원 재대화율 · 개선 전 9/20~10/2 · 개선 후 10/3~10/22</p>
-            <div class="bars" role="img" aria-label="재대화율 개선 전후: D1 6.8%에서 32.8%, D3 4.3%에서 23.9%, D7 0%에서 12.0%, 1주 내 8.5%에서 50.6%">
-              <div class="bar"><span class="k">D1 · 개선 전</span><span class="track"><span class="fill ghost" style="width:13.4%"></span></span><span class="v">6.8%</span></div>
-              <div class="bar"><span class="k">D1 · 개선 후</span><span class="track"><span class="fill" style="width:64.8%"></span></span><span class="v">32.8%</span></div>
-              <div class="bar"><span class="k">D3 · 개선 전</span><span class="track"><span class="fill ghost" style="width:8.5%"></span></span><span class="v">4.3%</span></div>
-              <div class="bar"><span class="k">D3 · 개선 후</span><span class="track"><span class="fill" style="width:47.2%"></span></span><span class="v">23.9%</span></div>
-              <div class="bar"><span class="k">D7 · 개선 전</span><span class="track"><span class="fill ghost" style="width:0%"></span></span><span class="v">0%</span></div>
-              <div class="bar"><span class="k">D7 · 개선 후</span><span class="track"><span class="fill" style="width:23.7%"></span></span><span class="v">12.0%</span></div>
-              <div class="bar"><span class="k">1주 내 · 개선 전</span><span class="track"><span class="fill ghost" style="width:16.8%"></span></span><span class="v">8.5%</span></div>
-              <div class="bar"><span class="k">1주 내 · 개선 후</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="v">50.6%</span></div>
+            <p class="stack-k" style="margin-bottom:.5rem">회원 재대화율</p>
+            <div class="tbl-wrap">
+              <table class="pk">
+                <thead><tr><th>기간</th><th>개선 전<br>(9/20~10/2)</th><th>개선 후<br>(10/3~10/22)</th><th>변화</th></tr></thead>
+                <tbody>
+                  <tr><td>D1</td><td>6.8%</td><td><b>32.8%</b></td><td>+26.0%p</td></tr>
+                  <tr><td>D3</td><td>4.3%</td><td><b>23.9%</b></td><td>+19.6%p</td></tr>
+                  <tr><td>D7</td><td>0%</td><td><b>12.0%</b></td><td>+12.0%p</td></tr>
+                  <tr><td>1주 안</td><td>8.5%</td><td><b>50.6%</b></td><td>+42.1%p</td></tr>
+                </tbody>
+              </table>
             </div>
             <div class="cols" style="margin-top:2.4rem" role="img" aria-label="첫 대화 주차별 D1 재대화율: 10/3~9 35.6%, 10/10~16 26.4%, 10/17~22 36.6%, 개선 전 6.8%">
               <div class="col"><span class="cv">6.8%</span><span class="cb ghost" style="height:17%"></span><span class="ck">개선 전</span></div>
@@ -804,28 +802,30 @@
       </article>
     <nav class="pager" aria-label="다른 프로젝트">
       <a href="#h-retention"><span class="label">← 이전 프로젝트</span><b>첫 대화 경험 개선: 추천 답변과 캐릭터챗·스토리챗 분리</b></a>
-      <a href="#h-xads"><span class="label">다음 프로젝트 →</span><b>X(트위터) 대만 타깃 광고 운영과 측정 체계</b></a>
+      <a href="#h-xads"><span class="label">다음 프로젝트 →</span><b>X 광고 운영</b></a>
     </nav>
   </div>
 </section>
-<section class="proj-page" id="h-xads" data-title="X(트위터) 대만 타깃 광고 운영과 측정 체계" hidden>
+<section class="proj-page" id="h-xads" data-title="X 광고 운영" hidden>
   <div class="wrap">
     <p class="label crumb proj-crumb"><a href="career.html#gaon-himitsu">← 가온프라임 / Himitsuchat</a></p>
       <article class="project">
         <div class="project-head">
           <p class="label">Himitsu · 퍼포먼스 마케팅 · 2026.09 — 현재</p>
-          <h1 class="ptitle">X(트위터) 대만 타깃 광고 운영과 측정 체계</h1>
-          <span class="kpi">신규 사용자 약 2,900명 · 1명당 약 ₩320</span>
+          <h1 class="ptitle">X 광고 운영</h1>
+          <span class="kpi">신규 사용자 1명당 약 ₩320 · 클릭당 비용 약 22% 절감 · 비슷한 광고비로 클릭 약 25% 증가</span>
         </div>
         <div class="highlights">
-          <p class="label hl-title">핵심 변화</p>
-          <div class="hl"><span class="hl-k">신규 사용자 (10월)</span><div class="hl-v" aria-label="신규 사용자 약 2,900명"><b>약 2,900명</b></div><span class="hl-n">대만 비중 91%</span></div>
-          <div class="hl"><span class="hl-k">신규 사용자 1명당 비용</span><div class="hl-v" aria-label="신규 사용자 1명당 약 322원"><b>약 ₩320</b></div><span class="hl-n">첫 채팅 1명당 약 ₩1,230</span></div>
+          <p class="label hl-title">핵심 성과</p>
+          <div class="hl"><span class="hl-k">신규 사용자 1명당 비용 (10월)</span><div class="hl-v" aria-label="신규 사용자 1명당 약 322원"><b>약 ₩320</b></div><span class="hl-n">첫 채팅까지 1명당 약 ₩1,230</span></div>
+          <div class="hl"><span class="hl-k">신규 사용자 (10월)</span><div class="hl-v" aria-label="신규 사용자 약 2,900명"><b>약 2,900명</b></div><span class="hl-n">한 달 만에 확보, 대만 비중 91%</span></div>
+          <div class="hl"><span class="hl-k">대만 클릭당 비용</span><div class="hl-v" aria-label="대만 클릭당 비용 약 97원에서 약 76원으로"><s>₩97</s><i aria-hidden="true">→</i><b>₩76</b></div><span class="hl-n">10월 → 11월, 약 22% 절감</span></div>
+          <div class="hl"><span class="hl-k">링크 클릭 (10월 대비)</span><div class="hl-v" aria-label="링크 클릭 약 25% 증가"><b>+약 25%</b></div><span class="hl-n">광고비는 약 5%만 늘림</span></div>
         </div>
         <div class="pbody">
           <div>
             <h4>개요</h4>
-            <p>대만 시장 테스트로 X 광고를 운영했습니다. 9월에 작게 시작해 10월 2일부터 본격 집행했고, 하루 노출을 약 10만 회에서 20만~27만 회로 늘렸습니다.</p>
+            <p>대만에서 X 광고를 시작해 첫 달에 신규 사용자 약 2,900명을 1명당 약 ₩320에 데려왔습니다. 9월에 작게 테스트한 뒤 10월 2일부터 본격 집행해 하루 노출을 약 10만 회에서 20만~27만 회로 키웠습니다. 대만에서 결제가 기대만큼 나오지 않자 11월에는 서브컬처 수용도와 구매력이 높은 미국·캐나다로 넓혔고, 구매가 늘었습니다.</p>
           </div>
           <div>
             <h4>10월 성과 (X 광고 관리자 + GA4 첫 유입 기준)</h4>
@@ -850,14 +850,23 @@
             </div>
           </div>
           <div>
-            <h4>측정 체계 구축</h4>
-            <ul>
-              <li><b>광고비 연동.</b> GA4에는 Google Ads 비용만 들어와 X 광고비가 비어 있었습니다. X 광고비를 직접 기록해 대시보드 매체별 광고비·ROAS에 붙이고, 기록 없는 기간은 0원 대신 ‘미연동’으로 표시했습니다.</li>
-              <li><b>ROAS 분리.</b> ROAS는 광고 매체 매출만으로 계산하고, 직접 유입이 포함된 ROAS는 따로 표시했습니다.</li>
-              <li><b>집계 단위.</b> X의 캠페인 1개가 GA4에선 캐릭터별 12개로 보여 비용은 매체 단위로만 비교했습니다.</li>
-            </ul>
+            <h4>11월: 미국·캐나다 확장</h4>
+            <p>대만은 유입은 싸게 들어왔지만 생각보다 결제로 이어지지 않았습니다. 그래서 캐릭터 AI 서비스처럼 서브컬처를 잘 받아들이고 구매력도 있는 미국·캐나다로 눈을 돌려, 새 캐릭터 소재로 광고를 시작했습니다. 대만은 클릭률이 낮은 광고 세트 예산을 줄이고 클릭이 잘 나온 세트에 모았습니다.</p>
+            <p style="margin-top:.8rem">그 결과 미국·캐나다에서 구매가 늘었고, 대만은 클릭당 비용이 더 내려갔습니다.</p>
+            <p class="stack-k" style="margin:1.2rem 0 .5rem">X 광고 관리자 기준, 10월 → 11월</p>
+            <div class="tbl-wrap">
+              <table class="pk">
+                <thead><tr><th>지표</th><th class="n">10월</th><th class="n">11월</th><th class="n">변화</th></tr></thead>
+                <tbody>
+                  <tr><td>대만 클릭률 (CTR)</td><td class="n">0.17%</td><td class="n"><b>0.23%</b></td><td class="n">약 1.4배</td></tr>
+                  <tr><td>대만 클릭당 비용</td><td class="n">약 ₩97</td><td class="n"><b>약 ₩76</b></td><td class="n">약 22% 절감</td></tr>
+                  <tr><td>미국·캐나다 클릭률 (신규)</td><td class="n">—</td><td class="n"><b>0.96%</b></td><td class="n">대만의 약 4배</td></tr>
+                  <tr><td>전체 링크 클릭 (10월 대비)</td><td class="n">—</td><td class="n"><b>약 25% 증가</b></td><td class="n">광고비는 약 5% 증가</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
-          <aside class="takeaway"><p class="label">인사이트</p><p class="tk-head">같은 잣대가 있어야 예산을 옮길 수 있다.</p><p>X 광고비를 대시보드에 붙이고 ROAS를 바로잡자 Google과 X를 같은 기준으로 비교할 수 있었습니다.</p></aside>
+          <aside class="takeaway"><p class="label">인사이트</p><p class="tk-head">싼 유입보다, 살 사람이 있는 시장.</p><p>대만에서는 1명당 약 ₩320에 사람을 모았지만 결제로 이어지지 않았습니다. 캐릭터 소재를 서브컬처를 즐기고 지갑도 여는 미국·캐나다로 옮기자 클릭률은 대만의 약 4배가 됐고 구매도 따라왔습니다.</p></aside>
         </div>
       </article>
     <nav class="pager" aria-label="다른 프로젝트">
@@ -975,7 +984,7 @@
         </div>
       </article>
     <nav class="pager" aria-label="다른 프로젝트">
-      <a href="#h-xads"><span class="label">← 이전 프로젝트</span><b>X(트위터) 대만 타깃 광고 운영과 측정 체계</b></a>
+      <a href="#h-xads"><span class="label">← 이전 프로젝트</span><b>X 광고 운영</b></a>
       <a href="career.html#gaon-himitsu"><span class="label">목록 →</span><b>가온프라임 / Himitsuchat 프로젝트</b></a>
     </nav>
   </div>
